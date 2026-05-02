@@ -1,0 +1,15 @@
+*
+.env
+__pycache__/
+!*.py
+!requirements.txt
+!README.md
+!Dockerfile
+!docker-compose.yml
+!.github/
+!.gitignore
+!.github/**
+object-tracking2/
+venv/
+venv39/
+evenv/
